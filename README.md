@@ -3,6 +3,7 @@
 I build software for market execution, microstructure research and portfolio operations. Across these independent projects, I focus on reproducible tests, measured performance and clear technical limits.
 
 ## Featured projects
+[![CoderCard for @aarya](https://coderlegion.com/codercard/aarya.svg)](https://coderlegion.com/user/aarya?ref=5687&utm_source=codercard&utm_medium=embed)
 
 ### Limit Order Book Engine
 
