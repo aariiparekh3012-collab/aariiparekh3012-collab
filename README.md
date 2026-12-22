@@ -37,7 +37,7 @@ A momentum strategy across US equities, Treasuries and gold, with inverse-volati
 
 ## Teaching and community
 
-- **[WiDS 6.0 mentor](https://github.com/aariiparekh3012-collab/WiDS-6.0-Limit-order-book-in-Python):** I run a four-week project with IIT Bombay's Analytics Club in which students build, test and benchmark an order book in Python, then research its order flow.
+- **WiDS 6.0 mentor:** I run a four-week project with IIT Bombay's Analytics Club in which students build, test and benchmark an order book in Python, then research its order flow.
 - **[Doggy-Tracker](https://github.com/aariiparekh3012-collab/Doggy-Tracker):** A prototype for tracking street dogs' vaccination and sterilisation, and for coordinating rescues and feeding by area.
 
 ## Writing and contact
