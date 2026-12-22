@@ -2,6 +2,8 @@
 
 I'm an energy engineering undergraduate at IIT Bombay who builds software to understand how markets and investment businesses work: how orders trade, how portfolios are run and how strategies hold up. I care about reproducible results and being clear about what a project doesn't prove.
 
+**Currently:** Intern at HDFC Asset Management Company (HDFC AMC), since December 2026.
+
 ## Featured projects
 
 ### Limit Order Book Engine
